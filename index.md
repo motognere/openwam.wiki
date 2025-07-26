@@ -1,17 +1,6 @@
 
-# 欢迎来到埃斯顿绳驱机械手臂(WAM)开源平台
+# 欢迎来到绳驱机械手臂(OpenWAM)开源平台
 
-
-## 关于埃斯顿
-
-[埃斯顿自动化](http://www.estun.com)成立于1993年，2015年在深圳证券交易所上市（股票代码002747）。得益于公司全体员工和核心团队多年来的努力奋斗，以及在自主核心技术研发的持续投入，公司已经成功培育当前二大核心业务：
-- 自动化核心部件及运动控制系统
-- 工业机器人及智能制造系统
-  
-
-埃斯顿作为中国运动控制领域具有影响力的企业之一，自动化核心部件产品线已完成从交流伺服系统到运动控制系统解决方案的战略转型，业务模式正在实现从单轴—单机—单元的全面升华；工业机器人产品线在公司自主核心部件的支撑下得到超高速发展，奠定公司作为国产机器人行业的龙头地位，通过推进机器人产品线“ALL Made By ESTUN”的战略，形成核心部件—工业机器人—机器人智能系统工程的全产业链竞争力，构建了从技术、成本到服务的全方位竞争优势。
-
-埃斯顿积极探索“国际化”发展战略，先后收购英国Trio，德国Cloos，控股德国M.A.i.公司，入股美国Barrett，意大利Euclid等公司，并在米兰建立欧洲研发中心，在品牌和技术上初步完成国际化布局，为公司实施在运动控制解决方案，智能化协作机器人，康复机器人以及工业4.0等方面的发展战略奠定了坚实基础。
 
 ## 关于WAM
 [WAM](https://advanced.barrett.com/wam-arm-1)在90年代由[美国Barrett公司](https://medical.barrett.com/about-barrett)研发。其核心技术用于Mako手术机器人、BURT康复机器人等。
@@ -23,22 +12,7 @@ WAM的所有关节都采用高性能无刷电机驱动，出色的FOC算法可�
 
 <img src="index.assets/wam%20with%20hand.png" style="zoom: 50%;" />
 
-图片中展示的BarrettHand灵巧手是单独的产品，不包含在WAM中。
 
 ## WAM规格书
 
 <img src="index.assets/wam_spec.png" alt="wam_spec" style="zoom: 50%;" />
-
-## Git地址
-
-Gitlab服务器地址：[http://git.estun.com:8085/explore](http://git.estun.com:8085/explore)
-
-## 联系方式
-
-地址：南京市江宁区燕湖路178号，南京埃斯顿医疗有限公司
-
-技术咨询：李子健 lizijian@estun.com
-
-市场咨询：杨同勋 yangtongxun@estun.com
-
-教育行业市场咨询：秦勇 qinyong@estun.com
